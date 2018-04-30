@@ -36,3 +36,6 @@ Inside `cordova/eKitabu/` run the following commands:
 
 ## Run the Android app on a connected device
 * `cca run android --device`
+
+# Development process
+Please, refer to the [Developing the mobile app](https://github.com/eKitabu/android-readium-js-viewer/wiki/Developing-the-mobile-app) wiki page.
